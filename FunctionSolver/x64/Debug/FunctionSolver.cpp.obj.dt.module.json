@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "FunctionSolver\\x64\\Debug\\FunctionSolver.cpp.obj.dt.obj",
+            "outputs": [
+                "FunctionSolver\\x64\\Debug\\FunctionSolver.cpp.obj.dt.module.json",
+                "FunctionSolver\\x64\\Debug\\FunctionSolver.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
