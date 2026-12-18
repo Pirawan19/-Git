@@ -171,6 +171,6 @@ int main() {
             return -2;
         }
     }
-    cout << "Bye" << endl;
+    cout << "Program finished successfully!" << endl;
     return 0;
 }
